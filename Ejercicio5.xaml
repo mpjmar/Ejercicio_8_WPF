@@ -7,6 +7,11 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <WrapPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Content="Click Event" Width="100" Height="50" Background="LightBlue" Click="Button_Click"/>
+            <Button Content="Mouse Enter" Width="100" Height="50" MouseEnter="Button_Mouse_Enter"/>
+            <Button Content="Left Click Event" Width="100" Height="50" MouseRightButtonDown="Button_Mouse_Right_Button_Down"/>
+        </WrapPanel>
 
     </Grid>
 </Window>

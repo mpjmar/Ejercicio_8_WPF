@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="2DAM – Desarrollo de interfaces" Height="400" Width="600">
     <Grid>
-        <TextBlock HorizontalAlignment="Center" Margin="0,0,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Center"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,0,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Center" FontSize="65"/>
 
     </Grid>
 </Window>

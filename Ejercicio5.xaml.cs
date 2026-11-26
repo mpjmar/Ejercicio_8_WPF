@@ -20,5 +20,20 @@ namespace Ejercicio_8_WPF
         {
             InitializeComponent();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show("Evento Button.Click - Un evento de acción directa");
+        }
+
+        private void Button_Mouse_Enter(object sender, MouseEventArgs e)
+        {
+            MessageBox.Show("Evento MouseEnter - Detecta cuando el ratón entra en el botón");
+        }
+
+        private void Button_Mouse_Right_Button_Down(object sender, MouseButtonEventArgs e)
+        {
+            MessageBox.Show("Evento Button_MouseRightButtonDown - Un evento de clic específico con el botón derecho");
+        }
     }
 }

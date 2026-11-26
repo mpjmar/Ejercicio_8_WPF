@@ -20,5 +20,10 @@ namespace Ejercicio_8_WPF
         {
             InitializeComponent();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show("Hola, has pulsado el botón");
+        }
     }
 }
